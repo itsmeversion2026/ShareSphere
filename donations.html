@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Donations - Shakesphere</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-light">
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+                <span class="text-gradient fs-4 fw-bold" style="background: linear-gradient(135deg, #7b2cbf, #f72585); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">SHARESPHERE</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link fw-medium" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active fw-medium" href="donations.html">Explore</a></li>
+                    <li class="nav-item"><a class="nav-link fw-medium" href="donate.html">Donate</a></li>
+                    <li class="nav-item"><a class="nav-link fw-medium" href="request.html">Request</a></li>
+                    <li class="nav-item"><a class="nav-link fw-medium" href="dashboard.html">Dashboard</a></li>
+                    <li class="nav-item ms-lg-3"><a class="btn btn-primary px-3 rounded-pill text-white" style="background: linear-gradient(135deg, #7b2cbf, #f72585); border: none;" href="donate.html">Donate Now</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header Banner -->
+    <div class="bg-white border-bottom py-4 mb-4">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb mb-2">
+                    <li class="breadcrumb-item"><a href="index.html" class="text-decoration-none">Home</a></li>
+                    <li class="breadcrumb-item active">Explore Donations</li>
+                </ol>
+            </nav>
+            <h1 class="fw-bold mb-1">Explore Available Donations</h1>
+            <p class="text-muted mb-0">Browse through items donated by community members ready for distribution.</p>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container mb-5">
+        <!-- Filter Bar -->
+        <div class="card border-0 shadow-sm rounded-4 p-4 mb-4">
+            <div class="row g-3">
+                <div class="col-md-4">
+                    <div class="input-group">
+                        <span class="input-group-text bg-white border-end-0"><i class="bi bi-search text-muted"></i></span>
+                        <input type="text" id="searchInput" class="form-control border-start-0 ps-0" placeholder="Search donor or item...">
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <select id="categoryFilter" class="form-select">
+                        <option value="">All Categories</option>
+                        <option value="Food">Food Supplies</option>
+                        <option value="Books">Books & Study</option>
+                        <option value="Clothing">Clothing & Wearables</option>
+                        <option value="Medical">Medical & Essentials</option>
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <select id="conditionFilter" class="form-select">
+                        <option value="">All Conditions</option>
+                        <option value="New">New</option>
+                        <option value="Like New">Like New</option>
+                        <option value="Good">Good</option>
+                        <option value="Usable">Usable</option>
+                    </select>
+                </div>
+                <div class="col-md-2">
+                    <button class="btn btn-dark w-100 rounded-pill" id="resetFilters">Reset</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Donations Grid -->
+        <div class="row g-4" id="donationsGrid">
+            <!-- Dynamic Donation Cards will be loaded via JS from LocalStorage -->
+        </div>
+    </div>
+
+    <!-- Request Modal / Quick Action -->
+    <div class="modal fade" id="requestModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content rounded-4 border-0 shadow">
+                <div class="modal-header border-0 pb-0">
+                    <h5 class="modal-title fw-bold" id="modalItemTitle">Request Donation Item</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="quickRequestForm">
+                        <input type="hidden" id="modalItemId">
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Your Name / Organization</label>
+                            <input type="text" class="form-control" id="reqName" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Contact Email / Phone</label>
+                            <input type="text" class="form-control" id="reqContact" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Quantity Required</label>
+                            <input type="number" class="form-control" id="reqQty" value="1" min="1" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Reason for Request</label>
+                            <textarea class="form-control" id="reqReason" rows="3" required placeholder="Briefly explain your need..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100 rounded-pill py-2 text-white" style="background: linear-gradient(135deg, #7b2cbf, #f72585); border: none;">Submit Request</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white pt-4 pb-3">
+        <div class="container text-center text-white-50 small">
+            &copy; 2026 Shakesphere (ShareSphere). All rights reserved.
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

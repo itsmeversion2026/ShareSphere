@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shakesphere - Give What You Can. Share What Matters.</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+                <div class="brand-logo-icon me-2 rounded-circle bg-gradient text-white d-flex align-items-center justify-content: center;" style="width: 40px; height: 40px; background: linear-gradient(135deg, #7b2cbf, #f72585);">
+                    <i class="bi bi-share-fill"></i>
+                </div>
+                <span class="text-gradient fs-4" style="background: linear-gradient(135deg, #7b2cbf, #f72585); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">SHARESPHERE</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link active fw-medium" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link fw-medium" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link fw-medium" href="donations.html">Explore</a></li>
+                    <li class="nav-item"><a class="nav-link fw-medium" href="donate.html">Donate</a></li>
+                    <li class="nav-item"><a class="nav-link fw-medium" href="request.html">Request</a></li>
+                    <li class="nav-item"><a class="nav-link fw-medium" href="dashboard.html">Dashboard</a></li>
+                    <li class="nav-item ms-lg-3"><a class="btn btn-outline-primary px-3 rounded-pill" href="login.html">Login</a></li>
+                    <li class="nav-item ms-2"><a class="btn btn-primary px-3 rounded-pill text-white" style="background: linear-gradient(135deg, #7b2cbf, #f72585); border: none;" href="admin/login.html">Admin</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-section py-5 position-relative overflow-hidden" style="background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);">
+        <div class="container py-5">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <span class="badge bg-purple-subtle text-purple mb-3 px-3 py-2 rounded-pill fw-semibold" style="background-color: rgba(123, 44, 191, 0.1); color: #7b2cbf;">CONNECT • SHARE • IMPACT</span>
+                    <h1 class="display-4 fw-extrabold mb-4 text-dark lh-tight">Connecting Resources to <span style="color: #f72585;">Change Lives.</span></h1>
+                    <p class="lead text-muted mb-4">Turn useful surplus into meaningful support for people and communities in need. Share what you can today.</p>
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="donate.html" class="btn btn-primary btn-lg rounded-pill px-4 py-3 text-white shadow-sm" style="background: linear-gradient(135deg, #7b2cbf, #3a0ca3); border: none;">Donate Items <i class="bi bi-heart-fill ms-2"></i></a>
+                        <a href="request.html" class="btn btn-outline-dark btn-lg rounded-pill px-4 py-3 shadow-sm">Request Help</a>
+                        <a href="donations.html" class="btn btn-outline-primary btn-lg rounded-pill px-4 py-3">Explore Donations</a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-image-wrapper p-3 bg-white rounded-4 shadow-lg position-relative">
+                        <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=800&q=80" alt="Community Support" class="img-fluid rounded-3 w-100 object-fit-cover" style="height: 380px;">
+                        <div class="position-absolute bottom-0 start-0 m-4 p-3 bg-white rounded-3 shadow-sm d-flex align-items-center">
+                            <div class="bg-success text-white rounded-circle p-2 me-3 d-flex align-items-center justify-content-center" style="width: 45px; height: 45px;">
+                                <i class="bi bi-shield-check fs-4"></i>
+                            </div>
+                            <div>
+                                <h6 class="mb-0 fw-bold">100% Verified Impact</h6>
+                                <small class="text-muted">Direct community matching</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Impact Statistics Bar -->
+    <section class="py-5 bg-white shadow-sm my-n4 position-relative z-1 container rounded-4 my-4">
+        <div class="row text-center g-4">
+            <div class="col-md-3 col-6 border-end">
+                <h2 class="fw-bold display-5 text-gradient" style="color: #7b2cbf;">12.5K+</h2>
+                <p class="text-muted text-uppercase fw-semibold small mb-0">Volunteers</p>
+            </div>
+            <div class="col-md-3 col-6 border-end">
+                <h2 class="fw-bold display-5 text-gradient" style="color: #f72585;">480+</h2>
+                <p class="text-muted text-uppercase fw-semibold small mb-0">NGO Partners</p>
+            </div>
+            <div class="col-md-3 col-6 border-end">
+                <h2 class="fw-bold display-5 text-gradient" style="color: #4361ee;">145K+</h2>
+                <p class="text-muted text-uppercase fw-semibold small mb-0">Items Delivered</p>
+            </div>
+            <div class="col-md-3 col-6">
+                <h2 class="fw-bold display-5 text-gradient" style="color: #2ec4b6;">99.4%</h2>
+                <p class="text-muted text-uppercase fw-semibold small mb-0">Verified Impact</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- How Shakesphere Works -->
+    <section class="py-5 bg-light" id="about">
+        <div class="container py-4">
+            <div class="text-center mb-5">
+                <span class="badge bg-primary-subtle text-primary px-3 py-2 rounded-pill fw-semibold mb-2">SIMPLE 3-STEP PROCESS</span>
+                <h2 class="fw-bold display-6">How Shakesphere Works</h2>
+                <p class="text-muted">Seamlessly connecting surplus resources to those who need them most.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card border-0 shadow-sm rounded-4 h-100 p-4 text-center hover-up">
+                        <div class="card-body">
+                            <div class="rounded-circle bg-purple-subtle text-white d-inline-flex align-items-center justify-content-center mb-4 fs-3 fw-bold shadow" style="width: 70px; height: 70px; background: linear-gradient(135deg, #7b2cbf, #f72585);">1</div>
+                            <h4 class="fw-bold mb-3">Donate</h4>
+                            <p class="text-muted">List useful surplus items, food, clothes, books, and resources securely through our quick submission form.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card border-0 shadow-sm rounded-4 h-100 p-4 text-center hover-up">
+                        <div class="card-body">
+                            <div class="rounded-circle bg-primary-subtle text-white d-inline-flex align-items-center justify-content-center mb-4 fs-3 fw-bold shadow" style="width: 70px; height: 70px; background: linear-gradient(135deg, #4361ee, #4cc9f0);">2</div>
+                            <h4 class="fw-bold mb-3">Match</h4>
+                            <p class="text-muted">Our admin and algorithmic engine connects verified donations to genuine community needs and emergency requests.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card border-0 shadow-sm rounded-4 h-100 p-4 text-center hover-up">
+                        <div class="card-body">
+                            <div class="rounded-circle bg-success-subtle text-white d-inline-flex align-items-center justify-content-center mb-4 fs-3 fw-bold shadow" style="width: 70px; height: 70px; background: linear-gradient(135deg, #2ec4b6, #2a9d8f);">3</div>
+                            <h4 class="fw-bold mb-3">Deliver & Track</h4>
+                            <p class="text-muted">Complete secure delivery, track fulfillment status in real-time, and record community impact transparently.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resource Categories & Featured Story -->
+    <section class="py-5">
+        <div class="container py-4">
+            <div class="row g-4 align-items-center">
+                <div class="col-lg-7">
+                    <h3 class="fw-bold mb-4">Resource Categories</h3>
+                    <div class="row g-3">
+                        <div class="col-sm-6">
+                            <div class="p-4 border rounded-4 bg-white shadow-sm d-flex align-items-center">
+                                <div class="fs-2 text-warning me-3 bg-warning-subtle p-3 rounded-3"><i class="bi bi-basket-fill"></i></div>
+                                <div>
+                                    <h5 class="fw-bold mb-1">Food Supplies</h5>
+                                    <p class="text-muted small mb-0">Fresh meals & pantry essentials</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="p-4 border rounded-4 bg-white shadow-sm d-flex align-items-center">
+                                <div class="fs-2 text-primary me-3 bg-primary-subtle p-3 rounded-3"><i class="bi bi-book-fill"></i></div>
+                                <div>
+                                    <h5 class="fw-bold mb-1">Books & Study</h5>
+                                    <p class="text-muted small mb-0">Textbooks & learning kits</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="p-4 border rounded-4 bg-white shadow-sm d-flex align-items-center">
+                                <div class="fs-2 text-danger me-3 bg-danger-subtle p-3 rounded-3"><i class="bi bi-bag-heart-fill"></i></div>
+                                <div>
+                                    <h5 class="fw-bold mb-1">Clothing & Wearables</h5>
+                                    <p class="text-muted small mb-0">Winter wear, shoes & apparel</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="p-4 border rounded-4 bg-white shadow-sm d-flex align-items-center">
+                                <div class="fs-2 text-success me-3 bg-success-subtle p-3 rounded-3"><i class="bi bi-hospital-fill"></i></div>
+                                <div>
+                                    <h5 class="fw-bold mb-1">Medical & Essentials</h5>
+                                    <p class="text-muted small mb-0">First aid, blankets & hygiene</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5">
+                    <div class="card border-0 shadow-lg rounded-4 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=600&q=80" alt="Success Story" class="card-img-top object-fit-cover" style="height: 220px;">
+                        <div class="card-body p-4">
+                            <span class="badge bg-success-subtle text-success mb-2 px-2 py-1 rounded">FEATURED SUCCESS STORY</span>
+                            <h4 class="fw-bold mb-2">East District Shelter Drive</h4>
+                            <p class="text-muted small mb-3">Over 500 winter jackets and nutritious food packs were distributed to families in need within 48 hours through Shakesphere platform coordination.</p>
+                            <a href="donations.html" class="btn btn-sm btn-outline-dark rounded-pill">Explore Available Items <i class="bi bi-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white pt-5 pb-4">
+        <div class="container">
+            <div class="row g-4 mb-4">
+                <div class="col-lg-4">
+                    <a class="navbar-brand fw-bold d-flex align-items-center mb-3" href="index.html">
+                        <span class="fs-4 text-white fw-bold">SHARESPHERE</span>
+                    </a>
+                    <p class="text-white-50">Connecting resources to change lives. Turn useful surplus into meaningful support for people and communities in need.</p>
+                </div>
+                <div class="col-lg-2 col-6">
+                    <h5 class="fw-bold mb-3 text-white">Quick Links</h5>
+                    <ul class="list-unstyled text-white-50">
+                        <li class="mb-2"><a href="index.html" class="text-decoration-none text-white-50">Home</a></li>
+                        <li class="mb-2"><a href="#about" class="text-decoration-none text-white-50">About</a></li>
+                        <li class="mb-2"><a href="donate.html" class="text-decoration-none text-white-50">Donate</a></li>
+                        <li class="mb-2"><a href="request.html" class="text-decoration-none text-white-50">Request</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-6">
+                    <h5 class="fw-bold mb-3 text-white">Platform</h5>
+                    <ul class="list-unstyled text-white-50">
+                        <li class="mb-2"><a href="donations.html" class="text-decoration-none text-white-50">Explore</a></li>
+                        <li class="mb-2"><a href="dashboard.html" class="text-decoration-none text-white-50">User Dashboard</a></li>
+                        <li class="mb-2"><a href="admin/dashboard.html" class="text-decoration-none text-white-50">Admin Portal</a></li>
+                        <li class="mb-2"><a href="login.html" class="text-decoration-none text-white-50">Login / Register</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="fw-bold mb-3 text-white">Contact</h5>
+                    <p class="text-white-50 mb-1"><i class="bi bi-envelope me-2"></i> support@shakesphere.org</p>
+                    <p class="text-white-50 mb-3"><i class="bi bi-telephone me-2"></i> +91 (0) 98765 43210</p>
+                    <div class="input-group">
+                        <input type="email" class="form-control rounded-start-pill" placeholder="Enter your email">
+                        <button class="btn btn-primary rounded-end-pill px-3" style="background: linear-gradient(135deg, #7b2cbf, #f72585); border: none;" type="button">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <hr class="border-secondary">
+            <div class="text-center text-white-50 small">
+                &copy; 2026 Shakesphere (ShareSphere). All rights reserved. BTech Web Technology End-Semester Project.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
