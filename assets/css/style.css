@@ -1,1 +1,17 @@
 
+body {
+    font-family: 'Inter', sans-serif;
+    color: #333;
+}
+.text-gradient {
+    background: linear-gradient(135deg, #7b2cbf, #f72585);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.hover-up {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.hover-up:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 1rem 3rem rgba(0,0,0,.175)!important;
+}

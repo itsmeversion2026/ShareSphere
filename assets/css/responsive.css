@@ -1,0 +1,26 @@
+/* ShareSphere responsive refinements */
+html { scroll-behavior: smooth; }
+body { overflow-x: hidden; }
+img { max-width: 100%; }
+.navbar .navbar-brand { white-space: nowrap; }
+.hero-section h1 { font-weight: 800; }
+.card, .rounded-4 { overflow-wrap: anywhere; }
+@media (max-width: 991.98px) {
+  .navbar-nav { align-items: stretch !important; padding: .75rem 0; }
+  .navbar-nav .nav-item { margin: .15rem 0 !important; }
+  .navbar-nav .btn { display: inline-block; width: fit-content; }
+  .hero-section .container { padding-top: 2rem !important; padding-bottom: 2rem !important; }
+}
+@media (max-width: 767.98px) {
+  .display-4 { font-size: clamp(2rem, 8vw, 3rem); }
+  .display-5 { font-size: 2rem; }
+  .display-6 { font-size: 1.65rem; }
+  .hero-image-wrapper img { height: 260px !important; }
+  .table-responsive { font-size: .875rem; }
+  section.py-5 { padding-top: 2.5rem !important; padding-bottom: 2.5rem !important; }
+}
+@media (max-width: 575.98px) {
+  .container { padding-left: 1rem; padding-right: 1rem; }
+  .btn-lg { font-size: 1rem; padding: .7rem 1.1rem !important; }
+  .navbar-brand .fs-4 { font-size: 1.15rem !important; }
+}
