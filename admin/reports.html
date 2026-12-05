@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reports & Analytics - Shakesphere Admin</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="../assets/css/style.css" rel="stylesheet">
+    <link href="../assets/css/admin.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+    <div class="container-fluid">
+        <div class="row">
+            <nav id="sidebar" class="col-md-3 col-lg-2 d-md-block bg-dark sidebar collapse text-white p-3 min-vh-100">
+                <div class="position-sticky pt-3">
+                    <div class="d-flex align-items-center mb-4 px-2">
+                        <div class="brand-logo-icon me-2 rounded-circle bg-purple text-white d-flex align-items-center justify-content-center" style="width: 35px; height: 35px; font-weight: bold;">S</div>
+                        <span class="fw-bold fs-5 text-white">SHARESPHERE</span>
+                    </div>
+                    <ul class="nav flex-column">
+                        <li class="nav-item mb-1"><a class="nav-link text-white-50 rounded-3 py-2 px-3" href="dashboard.html"><i class="bi bi-speedometer2 me-2"></i>Dashboard</a></li>
+                        <li class="nav-item mb-1"><a class="nav-link text-white-50 rounded-3 py-2 px-3" href="users.html"><i class="bi bi-people me-2"></i>Users</a></li>
+                        <li class="nav-item mb-1"><a class="nav-link text-white-50 rounded-3 py-2 px-3" href="donations.html"><i class="bi bi-basket me-2"></i>Donations</a></li>
+                        <li class="nav-item mb-1"><a class="nav-link text-white-50 rounded-3 py-2 px-3" href="requests.html"><i class="bi bi-file-text me-2"></i>Requests</a></li>
+                        <li class="nav-item mb-1"><a class="nav-link active bg-purple text-white rounded-3 py-2 px-3" href="reports.html"><i class="bi bi-bar-chart me-2"></i>Reports</a></li>
+                    </ul>
+                </div>
+            </nav>
+
+            <main class="col-md-9 ms-sm-auto col-lg-10 px-md-4 py-4">
+                <div class="d-flex justify-content-between align-items-center pb-3 mb-4 border-bottom">
+                    <h2 class="fw-bold text-dark">Reports & Analytics</h2>
+                    <div>
+                        <button class="btn btn-outline-purple btn-sm rounded-pill px-3 me-2"><i class="bi bi-file-earmark-excel me-1"></i>Export CSV</button>
+                        <button class="btn btn-purple btn-sm text-white rounded-pill px-3"><i class="bi bi-printer me-1"></i>Print Report</button>
+                    </div>
+                </div>
+
+                <div class="row g-4 mb-4">
+                    <div class="col-lg-8">
+                        <div class="card border-0 shadow-sm rounded-4 p-4 bg-white">
+                            <h5 class="fw-bold mb-3">Donations Over Time</h5>
+                            <div class="bg-light rounded-3 p-4 d-flex align-items-center justify-content-center text-muted" style="height: 220px;">
+                                <i class="bi bi-bar-chart-fill display-4 text-purple"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="card border-0 shadow-sm rounded-4 p-4 bg-white">
+                            <h5 class="fw-bold mb-3">Request Resolution</h5>
+                            <div class="mb-3">
+                                <div class="d-flex justify-content-between small fw-semibold mb-1"><span>Matched (70%)</span></div>
+                                <div class="progress" style="height: 8px;"><div class="progress-bar bg-success" style="width: 70%;"></div></div>
+                            </div>
+                            <div class="mb-3">
+                                <div class="d-flex justify-content-between small fw-semibold mb-1"><span>Pending (20%)</span></div>
+                                <div class="progress" style="height: 8px;"><div class="progress-bar bg-warning" style="width: 20%;"></div></div>
+                            </div>
+                            <div>
+                                <div class="d-flex justify-content-between small fw-semibold mb-1"><span>Closed (10%)</span></div>
+                                <div class="progress" style="height: 8px;"><div class="progress-bar bg-secondary" style="width: 10%;"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../assets/js/admin.js"></script>
+</body>
+</html>

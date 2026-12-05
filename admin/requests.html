@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Requests - Admin - Shakesphere</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="bg-light">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-lg-2 bg-dark text-white min-vh-100 p-4">
+                <h5 class="fw-bold mb-4 text-white">SHARESPHERE <span class="badge bg-primary fs-6">ADMIN</span></h5>
+                <div class="list-group list-group-dark list-group-flush bg-transparent">
+                    <a href="dashboard.html" class="list-group-item list-group-item-action bg-transparent text-white-50 py-3"><i class="bi bi-speedometer2 me-2"></i> Dashboard</a>
+                    <a href="donations.html" class="list-group-item list-group-item-action bg-transparent text-white-50 py-3"><i class="bi bi-heart me-2"></i> Donations</a>
+                    <a href="requests.html" class="list-group-item list-group-item-action bg-transparent text-white active py-3"><i class="bi bi-clipboard-check me-2"></i> Requests</a>
+                    <a href="users.html" class="list-group-item list-group-item-action bg-transparent text-white-50 py-3"><i class="bi bi-people me-2"></i> Users</a>
+                    <a href="stock.html" class="list-group-item list-group-item-action bg-transparent text-white-50 py-3"><i class="bi bi-box-seam me-2"></i> Stock & Reports</a>
+                    <a href="../index.html" class="list-group-item list-group-item-action bg-transparent text-warning py-3 mt-4"><i class="bi bi-globe me-2"></i> Public Website</a>
+                </div>
+            </div>
+            <div class="col-lg-10 p-4 p-lg-5">
+                <h2 class="fw-bold mb-4">Manage Requests</h2>
+                <div class="card border-0 shadow-sm rounded-4 p-4 mb-4">
+                    <div class="row g-3">
+                        <div class="col-md-6"><input type="text" class="form-control" placeholder="Search beneficiary or need..."></div>
+                        <div class="col-md-3"><select class="form-select"><option>All Urgencies</option><option>Critical</option><option>Normal</option></select></div>
+                        <div class="col-md-3"><select class="form-select"><option>All Statuses</option><option>Triaging</option><option>Matched</option></select></div>
+                    </div>
+                </div>
+                <div class="card border-0 shadow-sm rounded-4 p-4">
+                    <div class="table-responsive">
+                        <table class="table align-middle">
+                            <thead class="table-light">
+                                <tr><th>Beneficiary</th><th>Need</th><th>Urgency</th><th>Qty</th><th>Location</th><th>Status</th><th>Action</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>East District Shelter</strong></td>
+                                    <td>Infant Formula & Blankets</td>
+                                    <td><span class="badge bg-danger">Critical</span></td>
+                                    <td>20</td>
+                                    <td>District East</td>
+                                    <td><span class="badge bg-warning text-dark">Triaging</span></td>
+                                    <td><button class="btn btn-sm btn-primary rounded-pill">Match</button></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Community Library</strong></td>
+                                    <td>Storybooks</td>
+                                    <td><span class="badge bg-secondary">Normal</span></td>
+                                    <td>100</td>
+                                    <td>City Center</td>
+                                    <td><span class="badge bg-success">Matched</span></td>
+                                    <td><button class="btn btn-sm btn-outline-dark rounded-pill">View</button></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
